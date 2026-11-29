@@ -72,6 +72,11 @@ echo "Warning FailedMount MountVolume.SetUp failed for volume pvc-data timed out
 ./examples/run_k8s_examples.sh
 ```
 
+## Beginner Tutorial & Visual Dataset Builder
+
+- **Step-by-step Beginner Guide:** [docs/FASTTEXT_BEGINNER_TUTORIAL.md](docs/FASTTEXT_BEGINNER_TUTORIAL.md) — Explains how fastText works, its math (vectors, averaging, dot products, softmax, loss, learning rate, n-grams, subwords), and real-world uses (school, grocery, fruit rot, email triage, error logs) in plain middle-school-level language.
+- **HTML Dataset Builder Tool:** [tools/dataset_builder.html](tools/dataset_builder.html) — Open directly in any browser (no server required). Uses Tailwind CSS, vanilla JS, and `localStorage` to create, verify, test, and export stratified `.train` / `.valid` / `.test` files.
+
 ## Tests
 
 ```bash
