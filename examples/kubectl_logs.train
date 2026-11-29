@@ -1,0 +1,200 @@
+__label__healthy_startup 2026-11-28T10:00:01Z INFO Server listening on 0.0.0.0:8080 ready to accept connections
+__label__healthy_startup 2026-11-28T10:00:02Z INFO Connected to PostgreSQL connection pool max_conns=20 ping=2ms
+__label__healthy_startup 2026-11-28T10:00:03Z INFO Started Application in 1.842 seconds JVM running for 2.31
+__label__healthy_startup 2026-11-28T10:00:04Z INFO GET /healthz 200 OK duration=1.2ms
+__label__healthy_startup 2026-11-28T10:00:05Z INFO Worker pool initialized concurrency=8 subscribed to topic orders.created
+__label__healthy_startup 2026-11-28T10:00:06Z INFO gRPC server started on port 9090 health service status SERVING
+__label__healthy_startup 2026-11-28T10:00:07Z INFO Configuration loaded from /etc/app/config.yaml successfully
+__label__healthy_startup 2026-11-28T10:00:08Z INFO Cache warmup complete loaded 14200 keys into memory
+__label__healthy_startup 2026-11-28T10:00:09Z INFO GET /readyz 200 OK database=up redis=up
+__label__healthy_startup 2026-11-28T10:00:10Z INFO HTTP server started listening on :3000 environment=production
+__label__healthy_startup 2026-11-28T10:00:11Z INFO Metrics exporter listening on :9100/metrics prometheus ready
+__label__healthy_startup 2026-11-28T10:00:12Z INFO Database migrations up to date schema version 42
+__label__healthy_startup 2026-11-28T10:00:13Z INFO Redis client connected to redis-master.cache.svc:6379 latency=0.8ms
+__label__healthy_startup 2026-11-28T10:00:14Z INFO Leader election acquired lease kube-system/controller-lock
+__label__healthy_startup 2026-11-28T10:00:15Z INFO Processed batch of 250 events in 48ms error_count=0
+__label__healthy_startup 2026-11-28T10:00:16Z INFO TLS certificate loaded valid until 2027-05-01 server ready
+__label__healthy_startup 2026-11-28T10:00:17Z INFO Kafka consumer group joined partition assignment complete
+__label__healthy_startup 2026-11-28T10:00:18Z INFO Health check passed all dependencies healthy status 200 OK
+__label__healthy_startup 2026-11-28T10:00:19Z INFO Uvicorn running on http://0.0.0.0:8000 application startup complete
+__label__healthy_startup 2026-11-28T10:00:20Z INFO Nginx worker processes started listening on port 80 and 443
+__label__db_connection_error 2026-11-28T10:01:01Z ERROR failed to connect to database dial tcp 10.96.45.12:5432 connect connection refused
+__label__db_connection_error 2026-11-28T10:01:02Z ERROR pq FATAL sorry too many clients already database connection pool exhausted
+__label__db_connection_error 2026-11-28T10:01:03Z ERROR pq FATAL password authentication failed for user app_user on postgres
+__label__db_connection_error 2026-11-28T10:01:04Z ERROR sql query failed context deadline exceeded waiting for database connection pool
+__label__db_connection_error 2026-11-28T10:01:05Z ERROR mysql Error 1040 Too many connections cannot acquire connection from pool
+__label__db_connection_error 2026-11-28T10:01:06Z ERROR pgxpool unable to acquire connection dial tcp postgres-primary.db.svc:5432 i/o timeout
+__label__db_connection_error 2026-11-28T10:01:07Z ERROR sqlalchemy.exc.OperationalError could not connect to server Connection refused postgres port 5432
+__label__db_connection_error 2026-11-28T10:01:08Z ERROR HikariPool-1 Connection is not available request timed out after 30000ms database
+__label__db_connection_error 2026-11-28T10:01:09Z ERROR pq FATAL database payments_prod does not exist
+__label__db_connection_error 2026-11-28T10:01:10Z ERROR redis dial tcp redis-master:6379 connect connection refused
+__label__db_connection_error 2026-11-28T10:01:11Z ERROR MongoServerSelectionError connect ECONNREFUSED 10.96.12.88:27017 replica set unreachable
+__label__db_connection_error 2026-11-28T10:01:12Z ERROR pq FATAL the database system is in recovery mode cannot execute query
+__label__db_connection_error 2026-11-28T10:01:13Z ERROR database transaction aborted deadlock detected SQLSTATE 40P01
+__label__db_connection_error 2026-11-28T10:01:14Z ERROR failed to ping postgres server closed the connection unexpectedly broken pipe
+__label__db_connection_error 2026-11-28T10:01:15Z ERROR mysql dial tcp 10.96.33.10:3306 connect connection refused database unreachable
+__label__db_connection_error 2026-11-28T10:01:16Z ERROR psycopg2.OperationalError SSL connection has been closed unexpectedly postgres
+__label__db_connection_error 2026-11-28T10:01:17Z ERROR sql.DB max open connections 100 reached waiting for idle database connection
+__label__db_connection_error 2026-11-28T10:01:18Z ERROR pq FATAL remaining connection slots are reserved for non-replication superuser connections
+__label__db_connection_error 2026-11-28T10:01:19Z ERROR redis READONLY You can't write against a read only replica failover in progress
+__label__db_connection_error 2026-11-28T10:01:20Z ERROR database connection reset by peer while executing SELECT on orders table
+__label__auth_error 2026-11-28T10:02:01Z WARN HTTP 401 Unauthorized JWT token has expired exp claim in the past
+__label__auth_error 2026-11-28T10:02:02Z ERROR authentication failed invalid bearer token signature verification failed
+__label__auth_error 2026-11-28T10:02:03Z ERROR TLS handshake error from 10.244.1.22:51234 x509 certificate has expired or is not yet valid
+__label__auth_error 2026-11-28T10:02:04Z WARN HTTP 403 Forbidden user lacks required scope admin:write
+__label__auth_error 2026-11-28T10:02:05Z ERROR OIDC token verification failed failed to fetch JWKS from identity provider
+__label__auth_error 2026-11-28T10:02:06Z ERROR x509 certificate signed by unknown authority failed verifying client mTLS certificate
+__label__auth_error 2026-11-28T10:02:07Z WARN API key rejected status 401 Unauthorized invalid credentials
+__label__auth_error 2026-11-28T10:02:08Z ERROR gRPC Unauthenticated rpc error code Unauthenticated desc missing authorization metadata
+__label__auth_error 2026-11-28T10:02:09Z ERROR oauth2 token exchange failed invalid_client bad client_secret
+__label__auth_error 2026-11-28T10:02:10Z WARN mTLS handshake failed remote error tls bad certificate
+__label__auth_error 2026-11-28T10:02:11Z ERROR Vault login failed 403 permission denied invalid kubernetes service account JWT
+__label__auth_error 2026-11-28T10:02:12Z WARN HTTP 401 Unauthorized missing Authorization header on protected endpoint
+__label__auth_error 2026-11-28T10:02:13Z ERROR AWS STS AssumeRoleWithWebIdentity failed AccessDenied invalid identity token
+__label__auth_error 2026-11-28T10:02:14Z ERROR JWT issuer mismatch expected https://auth.corp.io got https://unknown
+__label__auth_error 2026-11-28T10:02:15Z WARN gRPC PermissionDenied rpc error code PermissionDenied desc caller not authorized
+__label__auth_error 2026-11-28T10:02:16Z ERROR TLS handshake error tls first record does not look like a TLS handshake
+__label__auth_error 2026-11-28T10:02:17Z WARN HTTP 401 Unauthorized session token revoked by identity provider
+__label__auth_error 2026-11-28T10:02:18Z ERROR failed to authenticate to registry 401 Unauthorized bad username or password
+__label__auth_error 2026-11-28T10:02:19Z ERROR x509 certificate is valid for svc.internal not api.prod.svc.cluster.local
+__label__auth_error 2026-11-28T10:02:20Z WARN Access denied 403 Forbidden RBAC policy rejected request
+__label__rate_limit_throttle 2026-11-28T10:03:01Z WARN HTTP 429 Too Many Requests rate limit exceeded retry-after 30s
+__label__rate_limit_throttle 2026-11-28T10:03:02Z WARN Waited for 1.045s due to client-side throttling not priority and fairness requesting GET /api/v1/pods
+__label__rate_limit_throttle 2026-11-28T10:03:03Z WARN API server request throttled client-side rate limiter QPS=5 burst=10 exceeded
+__label__rate_limit_throttle 2026-11-28T10:03:04Z WARN RateLimitExceeded quota exceeded for tenant acme-corp requests per minute limit 1000
+__label__rate_limit_throttle 2026-11-28T10:03:05Z WARN HTTP 429 Too Many Requests backoff retrying request in 2000ms
+__label__rate_limit_throttle 2026-11-28T10:03:06Z WARN AWS ThrottlingException Rate exceeded calling DescribeInstances retrying with exponential backoff
+__label__rate_limit_throttle 2026-11-28T10:03:07Z WARN envoy local_rate_limit rejected request status 429 token bucket empty
+__label__rate_limit_throttle 2026-11-28T10:03:08Z WARN gRPC ResourceExhausted rpc error code ResourceExhausted desc rate limit quota exceeded
+__label__rate_limit_throttle 2026-11-28T10:03:09Z WARN Waited for 2.312s due to client-side throttling controller-runtime kube-apiserver client
+__label__rate_limit_throttle 2026-11-28T10:03:10Z WARN Stripe API returned 429 Too Many Requests rate limit hit slowing down worker
+__label__rate_limit_throttle 2026-11-28T10:03:11Z WARN GitHub API rate limit exceeded X-RateLimit-Remaining 0 reset at 11:00:00Z
+__label__rate_limit_throttle 2026-11-28T10:03:12Z WARN APIPriorityAndFairness request rejected 429 Too Many Requests flowschema workload-low
+__label__rate_limit_throttle 2026-11-28T10:03:13Z WARN Redis rate limiter blocked IP 10.244.2.9 burst limit exceeded returning 429
+__label__rate_limit_throttle 2026-11-28T10:03:14Z WARN GCP QuotaExceeded 429 RESOURCE_EXHAUSTED read requests per minute exceeded
+__label__rate_limit_throttle 2026-11-28T10:03:15Z WARN Throttling client requests concurrency limit reached queuing request
+__label__rate_limit_throttle 2026-11-28T10:03:16Z WARN HTTP 429 Too Many Requests Retry-After 60 downstream API rate limit
+__label__rate_limit_throttle 2026-11-28T10:03:17Z WARN Waited for 1.850s due to client-side throttling requesting LIST /apis/apps/v1/deployments
+__label__rate_limit_throttle 2026-11-28T10:03:18Z WARN DynamoDB ProvisionedThroughputExceededException request rate is too high throttled
+__label__rate_limit_throttle 2026-11-28T10:03:19Z WARN Ingress rate limit triggered limit_req zone=api_limit returning 429 Too Many Requests
+__label__rate_limit_throttle 2026-11-28T10:03:20Z WARN Exponential backoff attempt 4 after 429 Too Many Requests from upstream gateway
+__label__timeout_upstream 2026-11-28T10:04:01Z ERROR HTTP 504 Gateway Timeout upstream request timeout calling payment-service:8080
+__label__timeout_upstream 2026-11-28T10:04:02Z ERROR HTTP 502 Bad Gateway upstream prematurely closed connection while reading response header
+__label__timeout_upstream 2026-11-28T10:04:03Z ERROR Post http://inventory-svc:8080/reserve context deadline exceeded Client.Timeout exceeded while awaiting headers
+__label__timeout_upstream 2026-11-28T10:04:04Z ERROR gRPC DeadlineExceeded rpc error code DeadlineExceeded desc context deadline exceeded calling billing-grpc
+__label__timeout_upstream 2026-11-28T10:04:05Z ERROR envoy upstream_reset_before_response_started connection timeout status 503 Service Unavailable
+__label__timeout_upstream 2026-11-28T10:04:06Z ERROR dial tcp 10.96.100.25:8080 i/o timeout calling upstream microservice
+__label__timeout_upstream 2026-11-28T10:04:07Z ERROR circuit breaker OPEN for upstream shipping-api consecutive timeouts exceeded threshold
+__label__timeout_upstream 2026-11-28T10:04:08Z ERROR nginx upstream timed out 110 Connection timed out while reading response header from upstream
+__label__timeout_upstream 2026-11-28T10:04:09Z ERROR HTTP 503 Service Unavailable no healthy upstream endpoints available in cluster
+__label__timeout_upstream 2026-11-28T10:04:10Z ERROR read tcp 10.244.1.10:44218->10.96.88.4:8080 i/o timeout upstream slow response
+__label__timeout_upstream 2026-11-28T10:04:11Z ERROR HTTP 504 Gateway Timeout proxy timed out waiting for backend pod after 30s
+__label__timeout_upstream 2026-11-28T10:04:12Z ERROR gRPC Unavailable rpc error code Unavailable desc connection error transport is closing
+__label__timeout_upstream 2026-11-28T10:04:13Z ERROR Get https://partner-api.external.com/v2/quote context deadline exceeded after 10s
+__label__timeout_upstream 2026-11-28T10:04:14Z ERROR envoy 504 upstream request timeout duration=15002ms service=checkout-svc
+__label__timeout_upstream 2026-11-28T10:04:15Z ERROR HTTP 502 Bad Gateway connect failed to upstream pod 10.244.3.42:8080
+__label__timeout_upstream 2026-11-28T10:04:16Z ERROR socket timeout waiting for response from search-service:9200 ETIMEDOUT
+__label__timeout_upstream 2026-11-28T10:04:17Z ERROR request canceled while waiting for upstream service context deadline exceeded
+__label__timeout_upstream 2026-11-28T10:04:18Z ERROR HTTP 503 Service Unavailable upstream connect error or disconnect/reset before headers
+__label__timeout_upstream 2026-11-28T10:04:19Z ERROR fallback triggered upstream recommendations-svc timed out after 5000ms
+__label__timeout_upstream 2026-11-28T10:04:20Z ERROR HTTP 504 Gateway Timeout backend failed to respond within read_timeout
+__label__crash_panic 2026-11-28T10:05:01Z FATAL panic runtime error invalid memory address or nil pointer dereference goroutine 42
+__label__crash_panic 2026-11-28T10:05:02Z FATAL fatal error concurrent map read and map write goroutine 108 running
+__label__crash_panic 2026-11-28T10:05:03Z ERROR Traceback (most recent call last): File /app/main.py line 88 KeyError user_id
+__label__crash_panic 2026-11-28T10:05:04Z FATAL java.lang.NullPointerException Cannot invoke method on null object at OrderService.java:142
+__label__crash_panic 2026-11-28T10:05:05Z FATAL java.lang.OutOfMemoryError Java heap space terminating JVM process
+__label__crash_panic 2026-11-28T10:05:06Z FATAL UnhandledPromiseRejectionWarning TypeError Cannot read properties of undefined reading id
+__label__crash_panic 2026-11-28T10:05:07Z FATAL panic runtime error index out of range [5] with length 3 stack trace follows
+__label__crash_panic 2026-11-28T10:05:08Z FATAL Segmentation fault core dumped signal SIGSEGV received in worker process
+__label__crash_panic 2026-11-28T10:05:09Z FATAL FATAL ERROR Reached heap limit Allocation failed JavaScript heap out of memory
+__label__crash_panic 2026-11-28T10:05:10Z ERROR thread main panicked at called Option::unwrap() on a None value src/handler.rs:54
+__label__crash_panic 2026-11-28T10:05:11Z FATAL panic runtime error slice bounds out of range [:12] with capacity 8
+__label__crash_panic 2026-11-28T10:05:12Z ERROR Traceback (most recent call last): File /app/worker.py line 210 ZeroDivisionError division by zero
+__label__crash_panic 2026-11-28T10:05:13Z FATAL fatal error all goroutines are asleep deadlock goroutine 1 chan receive
+__label__crash_panic 2026-11-28T10:05:14Z FATAL Exception in thread main java.lang.StackOverflowError at Parser.parse
+__label__crash_panic 2026-11-28T10:05:15Z FATAL runtime out of memory cannot allocate 67108864-byte block fatal error
+__label__crash_panic 2026-11-28T10:05:16Z ERROR Uncaught ReferenceError config is not defined at /app/dist/server.js:31
+__label__crash_panic 2026-11-28T10:05:17Z FATAL panic interface conversion interface {} is nil not string goroutine 19
+__label__crash_panic 2026-11-28T10:05:18Z FATAL abort signal SIGABRT received double free or corruption fasttop
+__label__crash_panic 2026-11-28T10:05:19Z ERROR Traceback (most recent call last): AttributeError NoneType object has no attribute strip
+__label__crash_panic 2026-11-28T10:05:20Z FATAL panic runtime error integer divide by zero goroutine 77
+__label__config_missing 2026-11-28T10:06:01Z FATAL required environment variable DATABASE_URL is not set exiting
+__label__config_missing 2026-11-28T10:06:02Z ERROR failed to load configuration open /etc/config/app.yaml no such file or directory
+__label__config_missing 2026-11-28T10:06:03Z FATAL yaml unmarshal error line 14 cannot unmarshal string into int field port
+__label__config_missing 2026-11-28T10:06:04Z ERROR missing required flag --cluster-id check deployment manifest args
+__label__config_missing 2026-11-28T10:06:05Z FATAL KeyError STRIPE_API_KEY environment variable missing from container spec
+__label__config_missing 2026-11-28T10:06:06Z ERROR invalid config JSON syntax error unexpected token at /etc/app/settings.json
+__label__config_missing 2026-11-28T10:06:07Z FATAL failed to read secret file /var/run/secrets/api-key no such file or directory
+__label__config_missing 2026-11-28T10:06:08Z ERROR configuration validation failed REDIS_HOST must not be empty
+__label__config_missing 2026-11-28T10:06:09Z FATAL unknown command line flag --enable-legacy-mode provided in entrypoint
+__label__config_missing 2026-11-28T10:06:10Z ERROR failed to parse duration env TIMEOUT_SECONDS invalid duration abc
+__label__config_missing 2026-11-28T10:06:11Z FATAL missing required environment variable AWS_REGION cannot initialize SDK
+__label__config_missing 2026-11-28T10:06:12Z ERROR open /etc/tls/ca.crt no such file or directory check volume mount config
+__label__config_missing 2026-11-28T10:06:13Z FATAL invalid configuration file /etc/prometheus/prometheus.yml field scrape_interval not found
+__label__config_missing 2026-11-28T10:06:14Z ERROR envconfig required key JWT_SECRET missing cannot start auth server
+__label__config_missing 2026-11-28T10:06:15Z FATAL config parse error invalid port number 99999 out of range
+__label__config_missing 2026-11-28T10:06:16Z ERROR failed to load dotenv file .env not found and required env vars unset
+__label__config_missing 2026-11-28T10:06:17Z FATAL nginx emerg unknown directive proxy_pass_invalid in /etc/nginx/nginx.conf:42
+__label__config_missing 2026-11-28T10:06:18Z ERROR missing required environment variable KAFKA_BROKERS exiting with code 1
+__label__config_missing 2026-11-28T10:06:19Z FATAL viper Config File config Not Found in [/etc/app /app]
+__label__config_missing 2026-11-28T10:06:20Z ERROR invalid boolean value for env FEATURE_NEW_UI expected true or false
+__label__kubectl_cli_error Error from server (NotFound): pods "api-server-xyz" not found
+__label__kubectl_cli_error The connection to the server localhost:8080 was refused - did you specify the right host or port?
+__label__kubectl_cli_error error: unable to recognize "deployment.yaml": no matches for kind "Deployment" in version "extensions/v1beta1"
+__label__kubectl_cli_error Error from server (BadRequest): container "app" in pod "web-7d8f9" is waiting to start: ContainerCreating
+__label__kubectl_cli_error error: a container name must be specified for pod api-6b7c8d, choose one of: [api sidecar-envoy]
+__label__kubectl_cli_error No resources found in prod namespace.
+__label__kubectl_cli_error error: You must be logged in to the server (Unauthorized)
+__label__kubectl_cli_error Error from server (Invalid): Deployment.apps "web" is invalid: spec.selector: Invalid value immutable field
+__label__kubectl_cli_error error: unable to upgrade connection: container not found ("worker")
+__label__kubectl_cli_error Error from server (Conflict): Operation cannot be fulfilled on deployments.apps "api": the object has been modified
+__label__kubectl_cli_error error: the path "k8s/service.yaml" does not exist
+__label__kubectl_cli_error Error from server (NotFound): namespaces "staging-2" not found
+__label__kubectl_cli_error error: error validating "pod.yaml": error validating data: ValidationError(Pod.spec): unknown field "replica"
+__label__kubectl_cli_error Error from server (AlreadyExists): configmaps "app-config" already exists
+__label__kubectl_cli_error Unable to connect to the server: dial tcp 192.168.64.2:6443: i/o timeout
+__label__kubectl_cli_error error: previous terminated container "api" in pod "api-0" not found
+__label__kubectl_cli_error Error from server (BadRequest): Pod "worker-1" is invalid: spec: Forbidden: pod updates may not change fields other than image
+__label__kubectl_cli_error error: context "prod-eks" does not exist in kubeconfig
+__label__kubectl_cli_error Unable to connect to the server: x509: certificate signed by unknown authority kubeconfig
+__label__kubectl_cli_error error: timed out waiting for the condition on deployments/checkout-api
+__label__storage_io_error 2026-11-28T10:08:01Z ERROR write /var/lib/data/segment-04.log no space left on device
+__label__storage_io_error 2026-11-28T10:08:02Z ERROR open /data/uploads/file.bin read-only file system cannot write
+__label__storage_io_error 2026-11-28T10:08:03Z ERROR open /var/lib/postgresql/data/PG_VERSION permission denied uid 1000
+__label__storage_io_error 2026-11-28T10:08:04Z ERROR fsync failed on /mnt/wal/000012.wal input/output error EIO
+__label__storage_io_error 2026-11-28T10:08:05Z FATAL disk quota exceeded unable to flush write-ahead log to /var/data
+__label__storage_io_error 2026-11-28T10:08:06Z ERROR mkdir /var/cache/nginx/client_temp permission denied read-only root filesystem
+__label__storage_io_error 2026-11-28T10:08:07Z ERROR RocksDB IO error No space left on device while writing SST table /data/db
+__label__storage_io_error 2026-11-28T10:08:08Z ERROR failed to create temporary file /tmp/export-9921.csv no space left on device
+__label__storage_io_error 2026-11-28T10:08:09Z ERROR EROFS read-only file system open /app/logs/runtime.log failed
+__label__storage_io_error 2026-11-28T10:08:10Z ERROR EACCES permission denied open /mnt/volume/state.json check fsGroup securityContext
+__label__storage_io_error 2026-11-28T10:08:11Z ERROR Kafka log cleaner failed java.io.IOException No space left on device on /var/lib/kafka/data
+__label__storage_io_error 2026-11-28T10:08:12Z ERROR sqlite3 OperationalError attempt to write a readonly database /data/app.db
+__label__storage_io_error 2026-11-28T10:08:13Z ERROR ENOSPC no space left on device failed to rotate log file /var/log/app.log
+__label__storage_io_error 2026-11-28T10:08:14Z ERROR failed to acquire file lock /var/lib/etcd/member/snap/db input/output error
+__label__storage_io_error 2026-11-28T10:08:15Z ERROR stat /mnt/nfs/archive stale NFS file handle ESTALE
+__label__storage_io_error 2026-11-28T10:08:16Z ERROR open /var/data/index.lock permission denied cannot write to persistent volume
+__label__storage_io_error 2026-11-28T10:08:17Z ERROR failed to write checkpoint file /checkpoints/epoch-3.pt no space left on device
+__label__storage_io_error 2026-11-28T10:08:18Z ERROR chmod /var/run/app.sock read-only file system operation not permitted
+__label__storage_io_error 2026-11-28T10:08:19Z ERROR IOException Disk full cannot append to lucene index segment /usr/share/elasticsearch/data
+__label__storage_io_error 2026-11-28T10:08:20Z ERROR open /var/log/audit.log permission denied check container user and volume permissions
+__label__dns_resolution_error 2026-11-28T10:09:01Z ERROR dial tcp lookup payments-svc.prod.svc.cluster.local on 10.96.0.10:53 no such host
+__label__dns_resolution_error 2026-11-28T10:09:02Z ERROR getaddrinfo ENOTFOUND redis-cache.internal.svc.cluster.local
+__label__dns_resolution_error 2026-11-28T10:09:03Z ERROR socket.gaierror [Errno -3] Temporary failure in name resolution resolving postgres.db.svc
+__label__dns_resolution_error 2026-11-28T10:09:04Z ERROR getaddrinfo EAI_AGAIN api.stripe.com DNS lookup failed
+__label__dns_resolution_error 2026-11-28T10:09:05Z ERROR lookup auth-service.default.svc.cluster.local on 10.96.0.10:53 server misbehaving
+__label__dns_resolution_error 2026-11-28T10:09:06Z ERROR java.net.UnknownHostException kafka-0.kafka-headless.messaging.svc.cluster.local
+__label__dns_resolution_error 2026-11-28T10:09:07Z ERROR lookup s3.us-east-1.amazonaws.com on 10.96.0.10:53 read udp i/o timeout CoreDNS unreachable
+__label__dns_resolution_error 2026-11-28T10:09:08Z ERROR curl (6) Could not resolve host: metrics-collector.monitoring.svc.cluster.local
+__label__dns_resolution_error 2026-11-28T10:09:09Z ERROR dial tcp lookup db-readonly.data.svc.cluster.local no such host NXDOMAIN
+__label__dns_resolution_error 2026-11-28T10:09:10Z ERROR DNS resolution failed for host search-cluster.prod.svc.cluster.local SERVFAIL
+__label__dns_resolution_error 2026-11-28T10:09:11Z ERROR getaddrinfo ENOTFOUND notification-svc.default.svc.cluster.local port 8080
+__label__dns_resolution_error 2026-11-28T10:09:12Z ERROR lookup vault.security.svc.cluster.local on 169.254.20.10:53 no such host
+__label__dns_resolution_error 2026-11-28T10:09:13Z ERROR socket.gaierror [Errno -2] Name or service not known host user-service
+__label__dns_resolution_error 2026-11-28T10:09:14Z ERROR dial tcp lookup elasticsearch-master.logging.svc.cluster.local on 10.96.0.10:53 server misbehaving
+__label__dns_resolution_error 2026-11-28T10:09:15Z ERROR failed to resolve hostname billing-api.finance.svc.cluster.local DNS query timeout
+__label__dns_resolution_error 2026-11-28T10:09:16Z ERROR java.net.UnknownHostException Temporary failure in name resolution for orders-db
+__label__dns_resolution_error 2026-11-28T10:09:17Z ERROR getaddrinfo EAI_AGAIN metadata.google.internal DNS resolver failed
+__label__dns_resolution_error 2026-11-28T10:09:18Z ERROR lookup grpc-gateway.edge.svc.cluster.local on 10.96.0.10:53 no such host
+__label__dns_resolution_error 2026-11-28T10:09:19Z ERROR nslookup can't resolve kubernetes.default.svc.cluster.local CoreDNS SERVFAIL
+__label__dns_resolution_error 2026-11-28T10:09:20Z ERROR dial tcp lookup webhook.cert-manager.svc on 10.96.0.10:53 read udp i/o timeout

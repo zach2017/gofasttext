@@ -1,0 +1,50 @@
+__label__CrashLoopBackOff Warning BackOff Back-off restarting failed container metrics-agent in pod metrics-agent-8f9e7d6c-q1w2e
+__label__CrashLoopBackOff State Waiting Reason CrashLoopBackOff Last State Terminated Reason Error Exit Code 1
+__label__CrashLoopBackOff Pod email-sender-4a5b6c7d-m8n9p CrashLoopBackOff container keeps restarting exit code 2
+__label__CrashLoopBackOff Back-off 2m40s restarting failed container sync-worker in pod sync-worker-0
+__label__CrashLoopBackOff Container webhook-server terminated with exit code 1 entering CrashLoopBackOff
+__label__ImagePullBackOff Warning Failed Failed to pull image registry.io/org/api:v5.2.0 manifest unknown not found
+__label__ImagePullBackOff State Waiting Reason ImagePullBackOff Back-off pulling image docker.io/corp/worker:latest
+__label__ImagePullBackOff Warning Failed Error ErrImagePull pull access denied unauthorized authentication required
+__label__ImagePullBackOff Failed to pull image gcr.io/my-proj/frontend:v8.1 x509 certificate signed by unknown authority
+__label__ImagePullBackOff Back-off pulling image ghcr.io/team/service:dev-123 ImagePullBackOff
+__label__OOMKilled Last State Terminated Reason OOMKilled Exit Code 137 container exceeded memory limit 1Gi
+__label__OOMKilled Warning OOMKilling Memory cgroup out of memory Killed process 7741 python
+__label__OOMKilled Container jvm-service terminated with reason OOMKilled exit code 137 memory limit reached
+__label__OOMKilled Pod etl-processor-3c4d5e-k7l8m killed by OOM killer exit code 137
+__label__OOMKilled State Terminated Reason OOMKilled Exit Code 137 cgroup memory limit 2Gi exceeded
+__label__CreateContainerConfigError Warning Failed Error CreateContainerConfigError secret api-tokens not found
+__label__CreateContainerConfigError State Waiting Reason CreateContainerConfigError configmap service-config not found
+__label__CreateContainerConfigError Warning Failed Error CreateContainerConfigError couldn't find key DB_PASS in Secret prod/postgres-secret
+__label__CreateContainerConfigError Pod worker-9a8b7c6d-t1u2v waiting CreateContainerConfigError secret missing in namespace
+__label__CreateContainerConfigError Warning Failed Error CreateContainerConfigError container has runAsNonRoot and image will run as root
+__label__SchedulingFailed Warning FailedScheduling 0/8 nodes are available 8 Insufficient cpu
+__label__SchedulingFailed Warning FailedScheduling 0/5 nodes are available 5 node(s) didn't match Pod's node affinity/selector
+__label__SchedulingFailed Warning FailedScheduling 0/4 nodes are available 4 node(s) had untolerated taint dedicated ml NoSchedule
+__label__SchedulingFailed Pod gpu-worker-1 Pending FailedScheduling 0/6 nodes are available 6 Insufficient nvidia.com/gpu
+__label__SchedulingFailed Warning FailedScheduling 0/10 nodes are available 10 Insufficient memory
+__label__ProbeFailed Warning Unhealthy Liveness probe failed HTTP probe failed with statuscode 500
+__label__ProbeFailed Warning Unhealthy Readiness probe failed Get http://10.244.5.19:8080/ready dial tcp connect connection refused
+__label__ProbeFailed Warning Unhealthy Startup probe failed HTTP probe failed with statuscode 503
+__label__ProbeFailed Warning Unhealthy Liveness probe failed context deadline exceeded Client.Timeout exceeded
+__label__ProbeFailed Warning Unhealthy Readiness probe failed exec healthcheck script exited with status 1
+__label__VolumeMountError Warning FailedMount MountVolume.SetUp failed for volume pvc-logs mount failed exit status 32
+__label__VolumeMountError Warning FailedAttachVolume Multi-Attach error for volume pvc-db-data Volume is already exclusively attached
+__label__VolumeMountError Warning FailedMount Unable to attach or mount volumes unmounted volumes=[data] timed out waiting for the condition
+__label__VolumeMountError Warning FailedAttachVolume AttachVolume.Attach failed for volume ebs-vol-99 VolumeInUse
+__label__VolumeMountError Warning FailedMount MountVolume.MountDevice failed for volume pvc-store wrong fs type bad superblock
+__label__NetworkError Warning FailedCreatePodSandBox Failed to create pod sandbox CNI plugin calico failed to set up network
+__label__NetworkError Warning FailedCreatePodSandBox networkPlugin cni failed IPAM no available IP addresses in subnet
+__label__NetworkError Warning NetworkNotReady network is not ready container runtime network not ready NetworkPluginNotReady
+__label__NetworkError Warning FailedCreatePodSandBox AWS VPC CNI failed to assign IP address ENI limit reached
+__label__NetworkError kube-proxy failed to execute iptables-restore network datapath sync error
+__label__RBACForbidden Error from server (Forbidden): pods is forbidden: User "system:serviceaccount:dev:bot" cannot list resource "pods" in API group ""
+__label__RBACForbidden Error from server (Forbidden): secrets is forbidden: User "alice@corp.com" cannot get resource "secrets" in namespace "prod"
+__label__RBACForbidden Error from server (Forbidden): deployments.apps is forbidden: User "ci-sa" cannot update resource "deployments" in API group "apps"
+__label__RBACForbidden Error from server (Forbidden): pods/exec is forbidden: User "viewer" cannot create resource "pods/exec" in namespace "staging"
+__label__RBACForbidden Error from server (Forbidden): nodes is forbidden: User "system:serviceaccount:ops:reader" cannot list resource "nodes" at the cluster scope
+__label__Evicted Warning Evicted The node was low on resource ephemeral-storage. Container app exceeded request
+__label__Evicted Warning Evicted The node had condition [DiskPressure]. Pod worker-5b6c7d evicted from node worker-1
+__label__Evicted Status Failed Reason Evicted Message Pod ephemeral local storage usage exceeds limit 10Gi
+__label__Evicted Warning Evicted The node was low on resource memory. Pod evicted due to MemoryPressure
+__label__Evicted Warning Evicted The node had condition [PIDPressure]. Pod evicted by kubelet eviction manager

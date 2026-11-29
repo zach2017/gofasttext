@@ -1,0 +1,200 @@
+__label__CrashLoopBackOff Warning BackOff Back-off restarting failed container api-server in pod api-server-7d9f8b6c4-xk2lm
+__label__CrashLoopBackOff State Waiting Reason CrashLoopBackOff Last State Terminated Reason Error Exit Code 1
+__label__CrashLoopBackOff Back-off restarting failed container worker in pod worker-6b89f4c9d-9pqlz restart count 14
+__label__CrashLoopBackOff Container payments-svc terminated with exit code 1 entering CrashLoopBackOff
+__label__CrashLoopBackOff Warning BackOff Back-off 5m0s restarting failed container auth-proxy in pod auth-proxy-55f9b8c7d-m4k2p
+__label__CrashLoopBackOff Pod checkout-service-84c6d7f9b-t7v2w status CrashLoopBackOff restarts 23 over last 1h
+__label__CrashLoopBackOff Last State Terminated Reason Error Exit Code 2 container crashed repeatedly after startup
+__label__CrashLoopBackOff Back-off restarting failed container ingester in pod metrics-ingester-0 CrashLoopBackOff
+__label__CrashLoopBackOff Container app exited with non-zero exit code 127 command not found CrashLoopBackOff
+__label__CrashLoopBackOff Warning BackOff Back-off 2m40s restarting failed container sidecar-envoy in pod gateway-9f7c6b5d-j8x2q
+__label__CrashLoopBackOff Pod notification-worker-6c7d8e9f-r3n5v keeps crashing on startup exit code 1 restart policy Always
+__label__CrashLoopBackOff Container scheduler-job terminated with exit code 139 segmentation fault CrashLoopBackOff
+__label__CrashLoopBackOff Back-off restarting failed container billing-api in pod billing-api-5d6f7c8b9-h2j4k
+__label__CrashLoopBackOff Last State Terminated Reason StartError Exit Code 128 container process failed to start repeatedly
+__label__CrashLoopBackOff Warning BackOff Back-off 40s restarting failed container fluent-bit in pod fluent-bit-ds-9x7z2
+__label__CrashLoopBackOff Pod orders-consumer-7f8a9b6c5-w4q8r CrashLoopBackOff container exited immediately with code 1
+__label__CrashLoopBackOff Container redis-exporter failed with exit code 2 back-off restarting failed container
+__label__CrashLoopBackOff State Waiting Reason CrashLoopBackOff Message back-off 1m20s restarting failed container web
+__label__CrashLoopBackOff Back-off restarting failed container catalog-svc in pod catalog-svc-4c5d6e7f8-p9m2n
+__label__CrashLoopBackOff Pod search-indexer-2 repeatedly terminating exit code 1 entering CrashLoopBackOff loop
+__label__ImagePullBackOff Warning Failed Failed to pull image registry.example.com/app:v2.4.1 rpc error code Unknown desc manifest unknown
+__label__ImagePullBackOff Warning Failed Error ErrImagePull failed to pull and unpack image docker.io/org/service:latest unauthorized authentication required
+__label__ImagePullBackOff Back-off pulling image ghcr.io/acme/backend:sha-9f8e7d6 ImagePullBackOff
+__label__ImagePullBackOff State Waiting Reason ImagePullBackOff Back-off pulling image gcr.io/prod-cluster/worker:v9.1.0
+__label__ImagePullBackOff Failed to pull image 123456789012.dkr.ecr.us-east-1.amazonaws.com/api:2.0 pull access denied repository does not exist
+__label__ImagePullBackOff Warning Failed Error ImagePullBackOff rpc error code NotFound failed to resolve reference tag not found
+__label__ImagePullBackOff Failed to pull image quay.io/team/processor:1.2.3 http response status 403 Forbidden denied requested access to the resource
+__label__ImagePullBackOff Warning Failed Failed to pull image myregistry.internal:5000/svc:v3 x509 certificate signed by unknown authority
+__label__ImagePullBackOff State Waiting Reason ErrImagePull image pull secret regcred invalid credentials unauthorized
+__label__ImagePullBackOff Back-off pulling image docker.io/library/nonexistent-image:99.0 ImagePullBackOff
+__label__ImagePullBackOff Failed to pull image registry.k8s.io/custom/agent:v4 toomanyrequests You have reached your pull rate limit
+__label__ImagePullBackOff Warning Failed Error ErrImagePull net/http TLS handshake timeout while pulling image from registry
+__label__ImagePullBackOff Pod frontend-6d7e8f9a-k3l4m stuck in ImagePullBackOff manifest for tag v3.9.9 not found
+__label__ImagePullBackOff Failed to pull image azurecr.io/payments/gateway:rc1 unauthorized authentication required to pull container image
+__label__ImagePullBackOff Warning Failed Error InvalidImageName Failed to apply default image tag invalid reference format
+__label__ImagePullBackOff Back-off pulling image artifactory.corp.net/docker/ml-runner:gpu-v2 ImagePullBackOff
+__label__ImagePullBackOff Failed to pull image registry.gitlab.com/core/service:dev failed to do request dial tcp registry lookup failed
+__label__ImagePullBackOff State Waiting Reason ImagePullBackOff no matching manifest for linux/arm64 in the manifest list entries
+__label__ImagePullBackOff Warning Failed Error ImageInspectError Failed to inspect image corrupted layer digest mismatch
+__label__ImagePullBackOff Back-off pulling image us-central1-docker.pkg.dev/proj/repo/app:v12 ImagePullBackOff
+__label__OOMKilled Last State Terminated Reason OOMKilled Exit Code 137 container exceeded memory limit 512Mi
+__label__OOMKilled Warning OOMKilling Memory cgroup out of memory Killed process 18422 java total-vm 2450120kB anon-rss 1048576kB
+__label__OOMKilled Container ml-inference terminated with reason OOMKilled exit code 137 memory limit 4Gi reached
+__label__OOMKilled Pod analytics-worker-7c8d9e0f-b2n4m killed by OOM killer exit code 137 cgroup memory limit exceeded
+__label__OOMKilled State Terminated Reason OOMKilled Exit Code 137 Started 10:01:02 Finished 10:14:55
+__label__OOMKilled System OOM encountered victim process python3 killed due to container memory limit 2Gi
+__label__OOMKilled Container elasticsearch-data terminated OOMKilled exit code 137 heap allocation exceeded pod memory limits
+__label__OOMKilled Warning OOMKilling Out of memory Killed process 4219 node rss 524288kB limit 512Mi
+__label__OOMKilled Pod report-generator-5f6a7b8c-x9y2z OOMKilled container memory usage hit 1024Mi limit
+__label__OOMKilled Last State Terminated Reason OOMKilled Exit Code 137 container cache-proxy ran out of memory
+__label__OOMKilled Memory cgroup out of memory Killed process 9981 go-service score 999 or sacrifice child
+__label__OOMKilled Container spark-executor-3 terminated with reason OOMKilled exit code 137
+__label__OOMKilled Pod video-transcoder-9b8c7d6e-p4q5r terminated OOMKilled memory limit 8Gi exhausted
+__label__OOMKilled Kernel invoked oom-killer in container pod-memory-cgroup exit code 137 OOMKilled
+__label__OOMKilled Last State Terminated Reason OOMKilled Exit Code 137 container kafka-connect exceeded 2048Mi memory limit
+__label__OOMKilled Container prom-server OOMKilled exit code 137 high cardinality series exceeded memory limit
+__label__OOMKilled Pod batch-etl-job-4d5e6f-t7u8v failed with reason OOMKilled exit code 137
+__label__OOMKilled Warning OOMKilling Memory cgroup out of memory Killed process 31022 ruby-worker
+__label__OOMKilled State Terminated Reason OOMKilled container image-resizer exceeded cgroup memory cap
+__label__OOMKilled Pod flink-taskmanager-1 restarted after OOMKilled exit code 137 memory pressure inside container
+__label__CreateContainerConfigError Warning Failed Error CreateContainerConfigError secret db-credentials not found
+__label__CreateContainerConfigError State Waiting Reason CreateContainerConfigError configmap app-settings not found
+__label__CreateContainerConfigError Warning Failed Error CreateContainerConfigError couldn't find key API_KEY in Secret default/stripe-secret
+__label__CreateContainerConfigError Pod api-gateway-6b7c8d9e-z2x3c waiting CreateContainerConfigError secret tls-cert not found in namespace prod
+__label__CreateContainerConfigError Warning Failed Error CreateContainerConfigError configmap feature-flags not found for envFrom
+__label__CreateContainerConfigError State Waiting Reason CreateContainerConfigError couldn't find key DATABASE_URL in ConfigMap prod/backend-cfg
+__label__CreateContainerConfigError Warning Failed Error CreateContainerConfigError secret aws-iam-keys not found container cannot start
+__label__CreateContainerConfigError Pod worker-5c6d7e8f-m4n5p CreateContainerConfigError failed to generate container configuration secret missing
+__label__CreateContainerConfigError Warning Failed Error CreateContainerConfigError container has runAsNonRoot and image will run as root
+__label__CreateContainerConfigError State Waiting Reason CreateContainerConfigError invalid environment variable reference in secretKeyRef
+__label__CreateContainerConfigError Warning Failed Error CreateContainerConfigError configmap nginx-conf not found in namespace ingress
+__label__CreateContainerConfigError Pod auth-svc-8f9a0b1c-r2s3t waiting CreateContainerConfigError secret jwt-signing-key not found
+__label__CreateContainerConfigError Warning Failed Error CreateContainerConfigError couldn't find key REDIS_PASSWORD in Secret cache/redis-auth
+__label__CreateContainerConfigError State Waiting Reason CreateContainerConfigError container must run as non-root user uid 0 forbidden
+__label__CreateContainerConfigError Warning Failed Error CreateContainerConfigError secret smtp-creds not found while resolving env vars
+__label__CreateContainerConfigError Pod billing-worker-3d4e5f6a-v7w8x CreateContainerConfigError configmap logging-config not found
+__label__CreateContainerConfigError Warning Failed Error CreateContainerConfigError couldn't find key CLIENT_SECRET in Secret oauth-secrets
+__label__CreateContainerConfigError State Waiting Reason CreateContainerConfigError secret registry-token not found in namespace staging
+__label__CreateContainerConfigError Warning Failed Error CreateContainerConfigError configmap env-defaults not found referenced by envFrom
+__label__CreateContainerConfigError Pod search-api-2a3b4c5d-k8l9m CreateContainerConfigError secret elastic-password not found
+__label__SchedulingFailed Warning FailedScheduling 0/6 nodes are available 6 Insufficient cpu preemption 0/6 nodes are available
+__label__SchedulingFailed Warning FailedScheduling 0/12 nodes are available 8 Insufficient memory 4 Insufficient cpu
+__label__SchedulingFailed Warning FailedScheduling 0/5 nodes are available 5 node(s) didn't match Pod's node affinity/selector
+__label__SchedulingFailed Warning FailedScheduling 0/4 nodes are available 4 node(s) had untolerated taint dedicated gpu NoSchedule
+__label__SchedulingFailed Pod training-job-7a8b9c0d-e1f2g Pending FailedScheduling 0/10 nodes are available 10 Insufficient nvidia.com/gpu
+__label__SchedulingFailed Warning FailedScheduling 0/8 nodes are available 3 node(s) were unschedulable 5 Insufficient memory
+__label__SchedulingFailed Warning FailedScheduling 0/6 nodes are available 6 node(s) didn't match pod anti-affinity rules
+__label__SchedulingFailed Warning FailedScheduling 0/9 nodes are available 9 node(s) had volume node affinity conflict
+__label__SchedulingFailed Pod db-replica-2 Pending FailedScheduling 0/3 nodes are available 3 node(s) didn't match pod topology spread constraints
+__label__SchedulingFailed Warning FailedScheduling 0/4 nodes are available 4 Too many pods on node max pods limit reached
+__label__SchedulingFailed Warning FailedScheduling 0/7 nodes are available 7 Insufficient ephemeral-storage
+__label__SchedulingFailed Warning FailedScheduling 0/5 nodes are available 2 node(s) had untolerated taint node.kubernetes.io/not-ready 3 Insufficient cpu
+__label__SchedulingFailed Pod cache-shard-4 Pending FailedScheduling 0/6 nodes are available 6 node(s) didn't match nodeSelector disktype ssd
+__label__SchedulingFailed Warning FailedScheduling 0/10 nodes are available 10 node(s) had untolerated taint spot true NoSchedule
+__label__SchedulingFailed Warning FailedScheduling 0/4 nodes are available 4 node(s) didn't have free ports for the requested pod ports
+__label__SchedulingFailed Warning FailedScheduling 0/12 nodes are available 12 Insufficient memory requested 64Gi
+__label__SchedulingFailed Pod StatefulSet-kafka-3 Pending FailedScheduling persistentvolumeclaim data-kafka-3 not bound
+__label__SchedulingFailed Warning FailedScheduling 0/3 nodes are available 3 node(s) had untolerated taint node-role.kubernetes.io/control-plane
+__label__SchedulingFailed Warning FailedScheduling 0/8 nodes are available 8 Insufficient cpu requested 16 cores
+__label__SchedulingFailed Pod ingress-controller-9x8y7z Pending FailedScheduling 0/5 nodes are available hostPort 443 already in use
+__label__ProbeFailed Warning Unhealthy Liveness probe failed HTTP probe failed with statuscode 500
+__label__ProbeFailed Warning Unhealthy Readiness probe failed Get http://10.244.1.18:8080/healthz dial tcp 10.244.1.18:8080 connect connection refused
+__label__ProbeFailed Warning Unhealthy Startup probe failed HTTP probe failed with statuscode 503 Service Unavailable
+__label__ProbeFailed Warning Unhealthy Liveness probe failed Get http://10.244.2.45:9000/live context deadline exceeded Client.Timeout exceeded
+__label__ProbeFailed Warning Unhealthy Readiness probe failed command /bin/grpc_health_probe exited with status 1
+__label__ProbeFailed Warning Unhealthy Liveness probe failed container web will be restarted after 3 consecutive probe failures
+__label__ProbeFailed Warning Unhealthy Readiness probe failed dial tcp 10.42.0.91:3000 i/o timeout
+__label__ProbeFailed Warning Unhealthy Startup probe failed dial tcp 10.244.3.12:8080 connect connection refused
+__label__ProbeFailed Warning Unhealthy Liveness probe failed HTTP probe failed with statuscode 502 Bad Gateway
+__label__ProbeFailed Warning Unhealthy Readiness probe failed HTTP probe failed with statuscode 503 endpoint removed from service
+__label__ProbeFailed Warning Unhealthy Liveness probe failed exec /usr/local/bin/check-health.sh timed out after 5s
+__label__ProbeFailed Warning Unhealthy Readiness probe failed Get http://10.128.0.34:8000/readyz EOF
+__label__ProbeFailed Warning Unhealthy Liveness probe failed TCP socket probe dial tcp 10.244.4.77:6379 connect connection refused
+__label__ProbeFailed Warning Unhealthy Startup probe failed HTTP probe failed with statuscode 404 Not Found on /startup
+__label__ProbeFailed Warning Unhealthy Readiness probe failed HTTP probe failed with statuscode 500 Internal Server Error
+__label__ProbeFailed Warning Unhealthy Liveness probe failed Get https://10.244.1.55:8443/healthz context deadline exceeded
+__label__ProbeFailed Warning Unhealthy Readiness probe failed exec pg_isready -U postgres failed exit status 2
+__label__ProbeFailed Warning Unhealthy Liveness probe failed container api-server killed because liveness probe failed
+__label__ProbeFailed Warning Unhealthy Startup probe failed container slow-boot failed startup probe will be restarted
+__label__ProbeFailed Warning Unhealthy Readiness probe failed gRPC probe failed status NOT_SERVING
+__label__VolumeMountError Warning FailedMount MountVolume.SetUp failed for volume data-vol mount failed exit status 32
+__label__VolumeMountError Warning FailedAttachVolume Multi-Attach error for volume pvc-8f7e6d5c Volume is already exclusively attached to one node and can't be attached to another
+__label__VolumeMountError Warning FailedMount Unable to attach or mount volumes unmounted volumes=[pgdata] timed out waiting for the condition
+__label__VolumeMountError Warning FailedMount MountVolume.MountDevice failed for volume pvc-12345 rpc error code Internal desc failed to format device
+__label__VolumeMountError Warning FailedAttachVolume AttachVolume.Attach failed for volume pvc-a1b2c3d4 VolumeInUse vol-0abc1234 is already attached
+__label__VolumeMountError Warning FailedMount MountVolume.SetUp failed for volume config-vol configmap app-config not found
+__label__VolumeMountError Warning FailedMount Unable to attach or mount volumes unmounted volumes=[shared-nfs] mount.nfs Connection timed out
+__label__VolumeMountError Warning FailedMount MountVolume.SetUp failed for volume tls-certs secret ingress-tls not found
+__label__VolumeMountError Warning FailedAttachVolume AttachVolume.NewAttacher failed for volume ebs-vol CSI driver ebs.csi.aws.com not found
+__label__VolumeMountError Warning FailedMount MountVolume.MountDevice failed for volume pvc-998877 wrong fs type bad option bad superblock on /dev/nvme1n1
+__label__VolumeMountError Warning FailedMount Unable to attach or mount volumes unmounted volumes=[logs] timed out waiting for the condition
+__label__VolumeMountError Warning FailedAttachVolume Multi-Attach error for volume pvc-redis-0 ReadWriteOnce volume attached to node worker-node-2
+__label__VolumeMountError Warning FailedMount MountVolume.SetUp failed for volume csi-secrets-store rpc error code PermissionDenied
+__label__VolumeMountError Warning FailedMount MountVolume.SetUp failed for volume host-path path /mnt/data does not exist
+__label__VolumeMountError Warning FailedAttachVolume AttachVolume.Attach failed for volume pd-disk-42 googleapi Error 400 resourceInUseByAnotherResource
+__label__VolumeMountError Warning FailedMount MountVolume.SetUp failed for volume pvc-media read-only file system cannot mount writable
+__label__VolumeMountError Warning FailedMount Unable to attach or mount volumes unmounted volumes=[storage] persistentvolumeclaim storage-pvc not found
+__label__VolumeMountError Warning FailedMount MountVolume.MountDevice failed for volume pvc-db-0 fsck failed exit status 4
+__label__VolumeMountError Warning FailedAttachVolume AttachVolume.Attach failed for volume az-disk-9 max data disks count exceeded on node
+__label__VolumeMountError Warning FailedMount MountVolume.SetUp failed for volume projected-token failed to sync secret cache timed out
+__label__NetworkError Warning FailedCreatePodSandBox Failed to create pod sandbox rpc error code Unknown desc failed to set up sandbox container network CNI plugin calico failed
+__label__NetworkError Warning FailedCreatePodSandBox networkPlugin cni failed to set up pod network IPAM failed no available IP addresses in subnet
+__label__NetworkError Warning NetworkNotReady network is not ready container runtime network not ready NetworkReady=false reason NetworkPluginNotReady
+__label__NetworkError Warning FailedCreatePodSandBox CNI failed to allocate IP address for pod vpc-cni ENI limit reached on node
+__label__NetworkError Warning FailedCreatePodSandBox failed to setup network for sandbox cilium-cni failed to connect to cilium daemon socket
+__label__NetworkError Error syncing pod failed to create pod sandbox flannel subnet.env no such file or directory
+__label__NetworkError Warning FailedCreatePodSandBox CNI plugin weave failed adding pod to network bridge interface down
+__label__NetworkError CoreDNS plugin errors HINFO 2049102 read udp 10.244.0.4:53 i/o timeout upstream nameserver unreachable
+__label__NetworkError kube-proxy failed to execute iptables-restore exit status 4 resource temporarily unavailable
+__label__NetworkError Warning FailedCreatePodSandBox failed to set up sandbox network open /etc/cni/net.d/10-calico.conflist no such file or directory
+__label__NetworkError Warning FailedCreatePodSandBox rpc error CNI plugin failed to assign IPv4 address pool exhausted in cluster CIDR
+__label__NetworkError Warning NetworkNotReady cni config uninitialized kubelet cannot start pods until CNI plugin is installed
+__label__NetworkError Warning FailedCreatePodSandBox failed to configure veth pair netlink file exists error setting up pod sandbox
+__label__NetworkError Calico Felix failed to program BGP route peer unreachable network policy sync error
+__label__NetworkError Warning FailedCreatePodSandBox AWS VPC CNI failed to assign IP address InsufficientFreeAddressesInSubnet
+__label__NetworkError Warning FailedCreatePodSandBox plugin type="aws-cni" failed add cmd error allocating IP from ipamd
+__label__NetworkError kube-dns lookup kubernetes.default.svc.cluster.local on 10.96.0.10:53 no such host network error
+__label__NetworkError Warning FailedCreatePodSandBox multus failed to invoke delegate CNI macvlan interface eth1 not found
+__label__NetworkError Warning FailedCreatePodSandBox failed to teardown sandbox network CNI DEL failed timeout
+__label__NetworkError Cilium agent failed to regenerate endpoint BPF map full network datapath error
+__label__RBACForbidden Error from server (Forbidden): pods is forbidden: User "system:serviceaccount:dev:ci-runner" cannot list resource "pods" in API group "" in the namespace "prod"
+__label__RBACForbidden Error from server (Forbidden): secrets is forbidden: User "jane@example.com" cannot get resource "secrets" in API group "" in the namespace "default"
+__label__RBACForbidden Error from server (Forbidden): deployments.apps is forbidden: User "system:serviceaccount:default:default" cannot create resource "deployments" in API group "apps" in the namespace "default"
+__label__RBACForbidden Error from server (Forbidden): nodes is forbidden: User "system:serviceaccount:monitoring:agent" cannot list resource "nodes" in API group "" at the cluster scope
+__label__RBACForbidden Error from server (Forbidden): clusterrolebindings.rbac.authorization.k8s.io is forbidden: User "dev-user" cannot create resource "clusterrolebindings" in API group "rbac.authorization.k8s.io"
+__label__RBACForbidden Error from server (Forbidden): pods/exec is forbidden: User "readonly-user" cannot create resource "pods/exec" in API group "" in the namespace "staging"
+__label__RBACForbidden Error from server (Forbidden): pods/log is forbidden: User "system:serviceaccount:qa:viewer" cannot get resource "pods/log" in API group "" in the namespace "prod"
+__label__RBACForbidden Error from server (Forbidden): configmaps is forbidden: User "system:serviceaccount:app:worker" cannot patch resource "configmaps" in API group "" in the namespace "app"
+__label__RBACForbidden Error from server (Forbidden): services is forbidden: User "deployer" cannot delete resource "services" in API group "" in the namespace "payments"
+__label__RBACForbidden Error from server (Forbidden): namespaces is forbidden: User "team-a" cannot create resource "namespaces" in API group "" at the cluster scope
+__label__RBACForbidden Error from server (Forbidden): customresourcedefinitions.apiextensions.k8s.io is forbidden: User "helm-sa" cannot update resource "customresourcedefinitions"
+__label__RBACForbidden Error from server (Forbidden): persistentvolumes is forbidden: User "system:serviceaccount:default:backup" cannot watch resource "persistentvolumes" at the cluster scope
+__label__RBACForbidden Error from server (Forbidden): secrets "db-pass" is forbidden: User "system:serviceaccount:web:frontend" cannot get resource "secrets" RBAC denied
+__label__RBACForbidden Error from server (Forbidden): roles.rbac.authorization.k8s.io is forbidden: User "intern" cannot bind role with higher privileges
+__label__RBACForbidden Error from server (Forbidden): ingresses.networking.k8s.io is forbidden: User "svc-bot" cannot update resource "ingresses" in API group "networking.k8s.io"
+__label__RBACForbidden Error from server (Forbidden): daemonsets.apps is forbidden: User "operator-sa" cannot create resource "daemonsets" in API group "apps" in the namespace "kube-system"
+__label__RBACForbidden Error from server (Forbidden): statefulsets.apps is forbidden: User "ci-deploy" cannot scale resource "statefulsets" in API group "apps" in the namespace "data"
+__label__RBACForbidden Error from server (Forbidden): pods/portforward is forbidden: User "auditor" cannot create resource "pods/portforward" in API group ""
+__label__RBACForbidden Error from server (Forbidden): serviceaccounts is forbidden: User "guest" cannot impersonate resource "serviceaccounts" in namespace "default"
+__label__RBACForbidden Error from server (Forbidden): jobs.batch is forbidden: User "system:serviceaccount:cron:runner" cannot create resource "jobs" in API group "batch"
+__label__Evicted Warning Evicted The node was low on resource ephemeral-storage. Container app was using 12582912Ki which exceeds its request of 0
+__label__Evicted Warning Evicted The node was low on resource memory. Threshold quantity 100Mi available 45Mi Pod evicted due to MemoryPressure
+__label__Evicted Status Failed Reason Evicted Message Pod ephemeral local storage usage exceeds the total limit of containers 10Gi
+__label__Evicted Warning Evicted The node had condition [DiskPressure]. Pod log-aggregator-7d8e9f-a1b2c evicted from node worker-4
+__label__Evicted Warning Evicted The node had condition [MemoryPressure]. Pod batch-worker-9c8d7e-x2y3z evicted to reclaim node memory
+__label__Evicted Warning Evicted The node had condition [PIDPressure]. Pod fork-runner-3a4b5c-m6n7p evicted from node worker-2
+__label__Evicted Warning Evicted The node was low on resource inodesFree. Container cache-builder evicted due to node inode exhaustion
+__label__Evicted Warning Preempted Preempted by kube-system/critical-controller on node worker-node-7 priority class eviction
+__label__Evicted Status Failed Reason Evicted Message The node was low on resource ephemeral-storage container scratch space exceeded
+__label__Evicted Warning Evicted Pod data-loader-6f7a8b-p9q0r evicted because node worker-3 entered DiskPressure taint node.kubernetes.io/disk-pressure
+__label__Evicted Warning Evicted The node was low on resource imagefs. Container buildkitd was using 25Gi ephemeral storage
+__label__Evicted Status Failed Reason Evicted Message Pod was evicted by kubelet eviction manager under MemoryPressure
+__label__Evicted Warning Evicted The node had condition [DiskPressure]. Reclaiming space by evicting BestEffort pod temp-job-4k5l6m
+__label__Evicted Warning Evicted Pod ephemeral local storage usage 15Gi exceeds limit 8Gi pod evicted
+__label__Evicted Warning Evicted The node was low on resource memory. Evicting Burstable pod ml-eval-2d3e4f-w8x9y
+__label__Evicted Status Failed Reason Evicted Message Node taint node.kubernetes.io/memory-pressure triggered pod eviction
+__label__Evicted Warning Evicted The node was low on resource ephemeral-storage. Container fluentd logs filled root filesystem
+__label__Evicted Warning Evicted Pod analytics-job-8b9c0d-j1k2l evicted during node drain disruption budget allowed
+__label__Evicted Status Failed Reason Evicted Message The node had condition [DiskPressure] kubelet evicted pod
+__label__Evicted Warning Evicted The node was low on resource memory. Available memory fell below evictionHard threshold

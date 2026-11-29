@@ -1,0 +1,102 @@
+
+======================================================================
+  Fruit Freshness & Rot Classifier - Evaluation & Examples
+======================================================================
+[INFO] Model under test: result/fruit_rot.bin
+[INFO] Held-out test set: examples/fruit_rot.test
+
+======================================================================
+  Step 1/3: Held-Out Test Set Metrics (fasttext test)
+======================================================================
+[INFO] Evaluating top-1 Precision (P@1) and Recall (R@1) across all unseen test examples...
+N	60
+P@1	1
+R@1	1
+
+======================================================================
+  Step 2/3: Per-Class Precision, Recall & F1-Score (fasttext test-label)
+======================================================================
+[INFO] Breaking down accuracy individually for fresh, overripe, and rotten classes...
+F1-Score : 1.000000  Precision : 1.000000  Recall : 1.000000   __label__rotten
+F1-Score : 1.000000  Precision : 1.000000  Recall : 1.000000   __label__overripe
+F1-Score : 1.000000  Precision : 1.000000  Recall : 1.000000   __label__fresh
+N	60
+P@1	1
+R@1	1
+
+======================================================================
+  Step 3/3: Example Predictions (Normal, Edge Cases & Typos)
+======================================================================
+[INFO] Running unseen human-style descriptions through predict-prob...
+
+  [Fresh] PASS
+  Input  : "bright red crisp apple smooth shiny skin smells clean and sweet"
+    Verdict: FRESH    (safe to eat)                       (confidence: 99.9%)
+    Scores : fresh=99.9%  |  overripe=0.1%  |  rotten=0.0%
+
+  [Fresh] PASS
+  Input  : "heavy orange with firm vibrant peel fresh citrus smell no soft spots"
+    Verdict: FRESH    (safe to eat)                       (confidence: 99.5%)
+    Scores : fresh=99.5%  |  overripe=0.4%  |  rotten=0.1%
+
+  [Edge Case - Natural Bloom] PASS
+  Input  : "blueberries firm dry deep blue with natural dusty white waxy bloom clean smell"
+    Verdict: FRESH    (safe to eat)                       (confidence: 99.0%)
+    Scores : fresh=99.0%  |  rotten=0.8%  |  overripe=0.1%
+
+  [Edge Case - Dark Avocado] PASS
+  Input  : "hass avocado dark bumpy skin yields gently to thumb press bright green creamy inside"
+    Verdict: FRESH    (safe to eat)                       (confidence: 95.9%)
+    Scores : fresh=95.9%  |  rotten=2.3%  |  overripe=1.8%
+
+  [Edge Case - Pear Russeting] PASS
+  Input  : "pear with natural brown russet speckles on firm crisp skin mild sweet scent"
+    Verdict: FRESH    (safe to eat)                       (confidence: 98.7%)
+    Scores : fresh=98.7%  |  overripe=1.3%  |  rotten=0.0%
+
+  [Overripe - Banana Bread] PASS
+  Input  : "banana peel covered in brown sugar freckles very soft sweet smell no mold"
+    Verdict: OVERRIPE (still edible - eat or bake soon)   (confidence: 99.8%)
+    Scores : overripe=99.8%  |  rotten=0.1%  |  fresh=0.1%
+
+  [Overripe - Slightly Bruised] PASS
+  Input  : "peach very soft slightly bruised rich sweet fragrance no fuzz no slime"
+    Verdict: OVERRIPE (still edible - eat or bake soon)   (confidence: 99.8%)
+    Scores : overripe=99.8%  |  fresh=0.2%  |  rotten=0.0%
+
+  [Overripe - Wrinkled Skin] PASS
+  Input  : "red apple slightly wrinkled dull skin soft mealy bite mild sweet smell no rot"
+    Verdict: OVERRIPE (still edible - eat or bake soon)   (confidence: 99.8%)
+    Scores : overripe=99.8%  |  fresh=0.2%  |  rotten=0.0%
+
+  [Rotten - Mold & Ooze] PASS
+  Input  : "strawberries leaking wet red juice with white fuzzy mold near the stem"
+    Verdict: ROTTEN   (spoiled - discard)                 (confidence: 98.6%)
+    Scores : rotten=98.6%  |  fresh=1.2%  |  overripe=0.2%
+
+  [Rotten - Fermented Odor] PASS
+  Input  : "apple has dark sunken wet brown spot smells strongly like vinegar and alcohol"
+    Verdict: ROTTEN   (spoiled - discard)                 (confidence: 98.2%)
+    Scores : rotten=98.2%  |  overripe=1.1%  |  fresh=0.8%
+
+  [Rotten - Citrus Mold] PASS
+  Input  : "orange feels soft and spongy with powdery green mold on rind musty odor"
+    Verdict: ROTTEN   (spoiled - discard)                 (confidence: 91.5%)
+    Scores : rotten=91.5%  |  overripe=5.2%  |  fresh=3.3%
+
+  [Rotten - Bad Avocado] PASS
+  Input  : "avocado feels hollow and mushy gray black stringy flesh rancid sour odor"
+    Verdict: ROTTEN   (spoiled - discard)                 (confidence: 97.7%)
+    Scores : rotten=97.7%  |  fresh=1.8%  |  overripe=0.4%
+
+  [Typo Resilience] PASS
+  Input  : "mushy slimy strawbery with green fuz smells like vinegr and fruit flys"
+    Verdict: ROTTEN   (spoiled - discard)                 (confidence: 99.0%)
+    Scores : rotten=99.0%  |  fresh=0.8%  |  overripe=0.1%
+
+  [Casual Phrasing] PASS
+  Input  : "bananna getting really soft lots of brown spots smells super sweet not moldy"
+    Verdict: OVERRIPE (still edible - eat or bake soon)   (confidence: 98.5%)
+    Scores : overripe=98.5%  |  rotten=1.2%  |  fresh=0.3%
+
+[INFO] Curated example scorecard: 14/14 matched expected label.

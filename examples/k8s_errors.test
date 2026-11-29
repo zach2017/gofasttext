@@ -1,0 +1,50 @@
+__label__CrashLoopBackOff Warning BackOff Back-off restarting failed container order-service in pod order-service-6c7d8e9f-a1b2c
+__label__CrashLoopBackOff State Waiting Reason CrashLoopBackOff container exited with code 1 restart count 9
+__label__CrashLoopBackOff Back-off 1m20s restarting failed container consumer in pod kafka-consumer-5d6e7f-x9y8z
+__label__CrashLoopBackOff Last State Terminated Reason Error Exit Code 139 CrashLoopBackOff
+__label__CrashLoopBackOff Pod webhook-handler-2a3b4c-d5e6f CrashLoopBackOff keeps failing immediately after startup
+__label__ImagePullBackOff Warning Failed Failed to pull image docker.io/acme/payments:v4.0.1 manifest unknown
+__label__ImagePullBackOff State Waiting Reason ImagePullBackOff Back-off pulling image ghcr.io/org/app:missing-tag
+__label__ImagePullBackOff Warning Failed Error ErrImagePull unauthorized authentication required pulling image
+__label__ImagePullBackOff Failed to pull image 987654321098.dkr.ecr.us-west-2.amazonaws.com/svc:v2 pull access denied
+__label__ImagePullBackOff Back-off pulling image quay.io/internal/agent:latest ImagePullBackOff rate limit exceeded
+__label__OOMKilled Last State Terminated Reason OOMKilled Exit Code 137 container memory limit 512Mi exceeded
+__label__OOMKilled Warning OOMKilling Memory cgroup out of memory Killed process 5521 node
+__label__OOMKilled Container search-worker terminated with reason OOMKilled exit code 137
+__label__OOMKilled Pod spark-driver-7f8e9d-p2q3r killed by OOM killer exit code 137 memory exhausted
+__label__OOMKilled State Terminated Reason OOMKilled Exit Code 137 container exceeded 4Gi memory cap
+__label__CreateContainerConfigError Warning Failed Error CreateContainerConfigError secret oauth-creds not found
+__label__CreateContainerConfigError State Waiting Reason CreateContainerConfigError configmap app-env not found
+__label__CreateContainerConfigError Warning Failed Error CreateContainerConfigError couldn't find key JWT_SECRET in Secret auth/jwt-keys
+__label__CreateContainerConfigError Pod api-5f6a7b8c-n1m2p CreateContainerConfigError configmap not found for envFrom
+__label__CreateContainerConfigError Warning Failed Error CreateContainerConfigError container has runAsNonRoot and image runs as root
+__label__SchedulingFailed Warning FailedScheduling 0/12 nodes are available 12 Insufficient memory
+__label__SchedulingFailed Warning FailedScheduling 0/6 nodes are available 6 Insufficient cpu preemption not possible
+__label__SchedulingFailed Warning FailedScheduling 0/4 nodes are available 4 node(s) didn't match Pod's node affinity/selector
+__label__SchedulingFailed Warning FailedScheduling 0/5 nodes are available 5 node(s) had untolerated taint gpu true NoSchedule
+__label__SchedulingFailed Pod db-node-3 Pending FailedScheduling 0/7 nodes are available 7 node(s) had volume node affinity conflict
+__label__ProbeFailed Warning Unhealthy Liveness probe failed HTTP probe failed with statuscode 500
+__label__ProbeFailed Warning Unhealthy Readiness probe failed Get http://10.244.9.12:8080/healthz dial tcp connect connection refused
+__label__ProbeFailed Warning Unhealthy Startup probe failed HTTP probe failed with statuscode 503 Service Unavailable
+__label__ProbeFailed Warning Unhealthy Liveness probe failed dial tcp 10.244.2.88:9090 i/o timeout
+__label__ProbeFailed Warning Unhealthy Readiness probe failed exec check-ready.sh exited with status 1
+__label__VolumeMountError Warning FailedMount MountVolume.SetUp failed for volume pg-storage mount failed exit status 32
+__label__VolumeMountError Warning FailedAttachVolume Multi-Attach error for volume pvc-554433 Volume is already exclusively attached to another node
+__label__VolumeMountError Warning FailedMount Unable to attach or mount volumes unmounted volumes=[uploads] timed out waiting for the condition
+__label__VolumeMountError Warning FailedAttachVolume AttachVolume.Attach failed for volume ebs-data-vol VolumeInUse
+__label__VolumeMountError Warning FailedMount MountVolume.MountDevice failed for volume pvc-cache bad superblock on /dev/xvdf
+__label__NetworkError Warning FailedCreatePodSandBox Failed to create pod sandbox CNI plugin calico failed to set up pod network
+__label__NetworkError Warning FailedCreatePodSandBox networkPlugin cni failed IPAM no available IP addresses in cluster subnet
+__label__NetworkError Warning NetworkNotReady container runtime network not ready NetworkPluginNotReady
+__label__NetworkError Warning FailedCreatePodSandBox cilium-cni failed to allocate IP address for sandbox
+__label__NetworkError Warning FailedCreatePodSandBox AWS VPC CNI failed InsufficientFreeAddressesInSubnet
+__label__RBACForbidden Error from server (Forbidden): secrets is forbidden: User "system:serviceaccount:dev:app" cannot get resource "secrets" in namespace "prod"
+__label__RBACForbidden Error from server (Forbidden): pods is forbidden: User "contractor@example.com" cannot delete resource "pods" in API group ""
+__label__RBACForbidden Error from server (Forbidden): deployments.apps is forbidden: User "deployer-sa" cannot patch resource "deployments" in API group "apps"
+__label__RBACForbidden Error from server (Forbidden): pods/log is forbidden: User "guest-user" cannot get resource "pods/log" in namespace "kube-system"
+__label__RBACForbidden Error from server (Forbidden): clusterroles.rbac.authorization.k8s.io is forbidden: User "team-dev" cannot create resource "clusterroles"
+__label__Evicted Warning Evicted The node was low on resource ephemeral-storage. Container worker exceeded request
+__label__Evicted Warning Evicted The node had condition [DiskPressure]. Pod log-shipper-3d4e5f evicted from node worker-9
+__label__Evicted Warning Evicted The node was low on resource memory. Pod evicted due to MemoryPressure
+__label__Evicted Status Failed Reason Evicted Message Pod ephemeral local storage usage exceeds total limit of containers 5Gi
+__label__Evicted Warning Evicted The node had condition [MemoryPressure]. Kubelet evicted pod to reclaim memory

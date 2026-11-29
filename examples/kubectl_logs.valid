@@ -1,0 +1,50 @@
+__label__healthy_startup 2026-11-28T11:00:01Z INFO Server listening on 0.0.0.0:8080 ready to accept connections
+__label__healthy_startup 2026-11-28T11:00:02Z INFO GET /healthz 200 OK database=up redis=up
+__label__healthy_startup 2026-11-28T11:00:03Z INFO Started Application in 2.104 seconds listening on port 3000
+__label__healthy_startup 2026-11-28T11:00:04Z INFO Connected to PostgreSQL connection pool successfully
+__label__healthy_startup 2026-11-28T11:00:05Z INFO gRPC server started on :9090 health status SERVING
+__label__db_connection_error 2026-11-28T11:01:01Z ERROR failed to connect to database dial tcp 10.96.22.14:5432 connect connection refused
+__label__db_connection_error 2026-11-28T11:01:02Z ERROR pq FATAL sorry too many clients already connection pool exhausted
+__label__db_connection_error 2026-11-28T11:01:03Z ERROR pq FATAL password authentication failed for user svc_api on postgres
+__label__db_connection_error 2026-11-28T11:01:04Z ERROR HikariPool-1 Connection is not available timed out waiting for database
+__label__db_connection_error 2026-11-28T11:01:05Z ERROR mysql Error 1040 Too many connections database pool full
+__label__auth_error 2026-11-28T11:02:01Z WARN HTTP 401 Unauthorized JWT token expired
+__label__auth_error 2026-11-28T11:02:02Z ERROR TLS handshake error x509 certificate has expired or is not yet valid
+__label__auth_error 2026-11-28T11:02:03Z WARN HTTP 403 Forbidden invalid bearer token missing required scope
+__label__auth_error 2026-11-28T11:02:04Z ERROR x509 certificate signed by unknown authority mTLS failed
+__label__auth_error 2026-11-28T11:02:05Z ERROR gRPC Unauthenticated rpc error code Unauthenticated invalid credentials
+__label__rate_limit_throttle 2026-11-28T11:03:01Z WARN HTTP 429 Too Many Requests rate limit exceeded retry-after 15s
+__label__rate_limit_throttle 2026-11-28T11:03:02Z WARN Waited for 1.520s due to client-side throttling requesting GET /api/v1/nodes
+__label__rate_limit_throttle 2026-11-28T11:03:03Z WARN API server request throttled client-side rate limiter QPS exceeded
+__label__rate_limit_throttle 2026-11-28T11:03:04Z WARN gRPC ResourceExhausted rate limit quota exceeded backoff retrying
+__label__rate_limit_throttle 2026-11-28T11:03:05Z WARN AWS ThrottlingException Rate exceeded retrying with exponential backoff
+__label__timeout_upstream 2026-11-28T11:04:01Z ERROR HTTP 504 Gateway Timeout upstream request timeout calling orders-svc:8080
+__label__timeout_upstream 2026-11-28T11:04:02Z ERROR HTTP 502 Bad Gateway upstream prematurely closed connection
+__label__timeout_upstream 2026-11-28T11:04:03Z ERROR gRPC DeadlineExceeded context deadline exceeded calling upstream service
+__label__timeout_upstream 2026-11-28T11:04:04Z ERROR nginx upstream timed out 110 Connection timed out reading response header
+__label__timeout_upstream 2026-11-28T11:04:05Z ERROR HTTP 503 Service Unavailable no healthy upstream endpoints available
+__label__crash_panic 2026-11-28T11:05:01Z FATAL panic runtime error invalid memory address or nil pointer dereference goroutine 12
+__label__crash_panic 2026-11-28T11:05:02Z ERROR Traceback (most recent call last): File /app/server.py line 45 KeyError token
+__label__crash_panic 2026-11-28T11:05:03Z FATAL java.lang.NullPointerException at PaymentController.java:99
+__label__crash_panic 2026-11-28T11:05:04Z FATAL Segmentation fault core dumped signal SIGSEGV
+__label__crash_panic 2026-11-28T11:05:05Z FATAL fatal error concurrent map writes goroutine 81
+__label__config_missing 2026-11-28T11:06:01Z FATAL required environment variable API_SECRET is not set exiting
+__label__config_missing 2026-11-28T11:06:02Z ERROR failed to load configuration open /etc/config/settings.yaml no such file or directory
+__label__config_missing 2026-11-28T11:06:03Z FATAL yaml unmarshal error cannot unmarshal string into int field timeout
+__label__config_missing 2026-11-28T11:06:04Z ERROR missing required flag --region check deployment manifest
+__label__config_missing 2026-11-28T11:06:05Z FATAL envconfig required key REDIS_URL missing cannot start service
+__label__kubectl_cli_error Error from server (NotFound): pods "worker-abc" not found
+__label__kubectl_cli_error The connection to the server localhost:8080 was refused - did you specify the right host or port?
+__label__kubectl_cli_error error: unable to recognize "ingress.yaml": no matches for kind "Ingress" in version "extensions/v1beta1"
+__label__kubectl_cli_error error: You must be logged in to the server (Unauthorized)
+__label__kubectl_cli_error No resources found in staging namespace.
+__label__storage_io_error 2026-11-28T11:08:01Z ERROR write /var/data/wal.log no space left on device
+__label__storage_io_error 2026-11-28T11:08:02Z ERROR open /data/output.bin read-only file system cannot write
+__label__storage_io_error 2026-11-28T11:08:03Z ERROR open /var/lib/data/state.db permission denied uid 1001
+__label__storage_io_error 2026-11-28T11:08:04Z ERROR fsync failed on /mnt/data/index input/output error EIO
+__label__storage_io_error 2026-11-28T11:08:05Z FATAL disk quota exceeded unable to flush log to /var/data
+__label__dns_resolution_error 2026-11-28T11:09:01Z ERROR dial tcp lookup billing-svc.prod.svc.cluster.local on 10.96.0.10:53 no such host
+__label__dns_resolution_error 2026-11-28T11:09:02Z ERROR getaddrinfo ENOTFOUND cache-master.internal.svc.cluster.local
+__label__dns_resolution_error 2026-11-28T11:09:03Z ERROR socket.gaierror [Errno -3] Temporary failure in name resolution
+__label__dns_resolution_error 2026-11-28T11:09:04Z ERROR lookup api.default.svc.cluster.local on 10.96.0.10:53 server misbehaving
+__label__dns_resolution_error 2026-11-28T11:09:05Z ERROR java.net.UnknownHostException db-primary.data.svc.cluster.local
